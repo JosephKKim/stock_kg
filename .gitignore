@@ -1,0 +1,34 @@
+# 환경 변수 / API 키
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+*.egg
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 테스트 캐시
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 로컬 DB (데이터는 각자 수집)
+data/
+
+# 그래프 렌더링 임시 파일
+graph.html

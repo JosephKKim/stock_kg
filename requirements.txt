@@ -1,0 +1,44 @@
+# StockKG — 의존성 패키지
+
+
+# Google Gemini LLM
+google-generativeai>=0.7.0
+
+# HTTP / 비동기
+httpx>=0.27.0
+aiohttp>=3.9.0
+
+# RSS 파싱
+feedparser>=6.0.11
+
+# 설정 / 환경변수
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+python-dotenv>=1.0.0
+
+# 스케줄링
+apscheduler>=3.10.4
+
+# 로깅
+loguru>=0.7.2
+
+# 날짜/시간
+python-dateutil>=2.9.0
+
+# 유틸리티
+tenacity>=8.3.0      # 재시도 로직
+rich>=13.7.0         # 콘솔 출력 이쁘게
+
+# 테스트
+pytest>=8.2.0
+pytest-asyncio>=0.23.0
+
+# 시각화 대시보드
+streamlit>=1.33.0
+pandas>=2.2.0
+networkx>=3.2.1
+pyvis>=0.3.2
+
+# API 서버
+fastapi>=0.110.0
+uvicorn>=0.29.0
